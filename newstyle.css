@@ -1,0 +1,694 @@
+@import url("https://db.onlinewebfonts.com/c/226f58ab113a6d821def90a7d6dc2427?family=GT+Pressura+Mono+Regular+Regular");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"GT Pressura Mono Regular Regular";
+    overflow-x:hidden;
+}
+
+.navbar{
+
+    width:100%;
+    padding:25px 40px;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:white;
+
+    z-index:1000;
+}
+
+.right,
+.left{
+
+    width:35%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.fixed-menu{
+
+    position:fixed;
+    top:-110%;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    background:crimson;
+
+    transition:.5s;
+
+    z-index:999;
+}
+
+.hero{
+
+    margin-top:90px;
+
+    text-align:center;
+
+    font-family:sans-serif;
+
+    font-size:180px;
+    font-weight:800;
+}
+
+.cursor-box{
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    transform:translate(-50%,-50%);
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    z-index:999;
+}
+
+.cursor-box video{
+
+    width:400px;
+    height:400px;
+
+    object-fit:cover;
+}
+
+.pointer{
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:blue;
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    transform:translate(-50%,-50%);
+
+    pointer-events:none;
+
+    z-index:1001;
+}
+
+.videoshell{
+
+    display:flex;
+    justify-content:center;
+    margin:80px 0;
+}
+
+.videoshell iframe{
+
+    width:90vw;
+    height:95vh;
+}
+
+.hero-text{
+
+    text-align:center;
+
+    font-size:70px;
+
+    font-weight:800;
+
+    font-family:sans-serif;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+    margin:100px auto;
+}
+
+.hover-trigger{
+
+    position:relative;
+    display:inline-block;
+
+    text-decoration:underline;
+}
+
+.image-stack{
+
+    position:absolute;
+
+    width:250px;
+    height:330px;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    pointer-events:none;
+
+    display:none;
+}
+
+.stack-card{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.hover-trigger:hover .image-stack{
+
+    display:block;
+}
+
+.new{
+
+    width:100vw;
+    height:100vh;
+
+    background:crimson;
+
+    display:flex;
+
+    justify-content:space-evenly;
+    align-items:center;
+}
+
+.box1,
+.box2{
+
+    width:500px;
+    height:500px;
+
+    background:white;
+
+    border:2px solid black;
+}
+/* =====================================================
+   PLAYGROUND
+===================================================== */
+
+.playground {
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 40px 150px;
+    background: #fff;
+}
+
+
+/* Header */
+
+.playground-header {
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.playground-header span {
+    display: block;
+    font-family: "GT Pressura Mono Regular Regular";
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.playground-header h2 {
+    text-align: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(90px, 16vw, 240px);
+
+    line-height: .8;
+
+    font-weight: 900;
+
+    letter-spacing: -12px;
+
+    margin: 0;
+
+    color: #111;
+
+    text-transform: uppercase;
+}
+
+
+/* =====================================================
+   PROJECT GRID
+===================================================== */
+
+.projects {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 100px 40px;
+
+    width: 100%;
+
+}
+
+
+/* Project */
+
+.project {
+
+    position: relative;
+
+    cursor: none;
+
+}
+
+
+/* Image */
+
+.project-image {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 600px;
+
+    overflow: hidden;
+
+    background: #eee;
+}
+
+
+.project-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .7s cubic-bezier(.2,.7,.2,1);
+
+}
+
+
+/* Zoom */
+
+.project:hover .project-image img {
+
+    transform: scale(1.06);
+
+}
+
+
+/* Project label */
+
+.project-label {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 20px;
+
+    padding: 8px 14px;
+
+    background: #111;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+}
+
+
+/* Project info */
+
+.project-info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 15px;
+
+    font-family: "GT Pressura Mono Regular Regular";
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+}
+
+
+/* =====================================================
+   DIFFERENT PROJECT SIZES
+===================================================== */
+
+.project-matera {
+
+    margin-top: 0;
+
+}
+
+
+.project-chance {
+
+    margin-top: 100px;
+
+}
+
+
+.project-silvr {
+
+    margin-top: -30px;
+
+}
+
+
+.project-intramuro {
+
+    margin-top: 70px;
+
+}
+
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.services {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 100px 40px;
+
+    background: #fff;
+
+    overflow: hidden;
+
+}
+
+
+.services-top {
+
+    margin-bottom: 100px;
+
+    font-family: "GT Pressura Mono Regular Regular";
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* Services text */
+
+.services-content {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+.service-item {
+
+    position: relative;
+
+    cursor: pointer;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(55px, 7vw, 120px);
+
+    line-height: .85;
+
+    font-weight: 900;
+
+    letter-spacing: -5px;
+
+    color: #d7d7d7;
+
+    text-align: center;
+
+    transition:
+        color .35s ease,
+        transform .35s ease;
+
+}
+
+
+.service-item:hover {
+
+    color: #111;
+
+    transform: scale(1.03);
+
+    z-index: 5;
+
+}
+
+
+/* Keep other services light */
+
+.services-content:hover .service-item:not(:hover) {
+
+    color: #d7d7d7;
+
+}
+
+
+/* See all */
+
+.see-all {
+
+    text-align: center;
+
+    margin-top: 100px;
+
+    font-family: "GT Pressura Mono Regular Regular";
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =====================================================
+   SERVICE PREVIEW IMAGE
+===================================================== */
+
+.service-item::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 230px;
+
+    height: 150px;
+
+    background-image: var(--service-image);
+
+    background-size: cover;
+
+    background-position: center;
+
+    left: 50%;
+
+    top: 50%;
+
+    transform:
+        translate(-50%, -50%)
+        scale(.5)
+        rotate(-5deg);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+        opacity .3s ease,
+        transform .4s ease;
+
+}
+
+
+.service-item:hover::after {
+
+    opacity: 1;
+
+    transform:
+        translate(-50%, -50%)
+        scale(1)
+        rotate(-5deg);
+
+}
+
+
+/* Different preview images */
+
+.service-item:nth-child(1) {
+    --service-image: url("download.jpg");
+}
+
+.service-item:nth-child(2) {
+    --service-image: url("download (1).jpg");
+}
+
+.service-item:nth-child(3) {
+    --service-image: url("download (2).jpg");
+}
+
+.service-item:nth-child(4) {
+    --service-image: url("images.jpg");
+}
+
+.service-item:nth-child(5) {
+    --service-image: url("download.jpg");
+}
+
+.service-item:nth-child(6) {
+    --service-image: url("download (1).jpg");
+}
+
+.service-item:nth-child(7) {
+    --service-image: url("download (2).jpg");
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .playground {
+
+        padding: 100px 20px;
+
+    }
+
+
+    .playground-header h2 {
+
+        font-size: 100px;
+
+        letter-spacing: -6px;
+
+    }
+
+
+    .projects {
+
+        grid-template-columns: 1fr;
+
+        gap: 70px;
+
+    }
+
+
+    .project-chance,
+    .project-silvr,
+    .project-intramuro {
+
+        margin-top: 0;
+
+    }
+
+
+    .project-image {
+
+        height: 500px;
+
+    }
+
+
+    .services {
+
+        padding: 80px 20px;
+
+    }
+
+
+    .service-item {
+
+        font-size: 11vw;
+
+        letter-spacing: -3px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .playground-header h2 {
+
+        font-size: 70px;
+
+        letter-spacing: -4px;
+
+    }
+
+
+    .project-image {
+
+        height: 400px;
+
+    }
+
+
+    .project-info {
+
+        font-size: 9px;
+
+    }
+
+
+    .service-item {
+
+        font-size: 10vw;
+
+        letter-spacing: -2px;
+
+    }
+
+}
